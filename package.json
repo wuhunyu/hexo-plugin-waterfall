@@ -1,0 +1,15 @@
+{
+  "name": "hexo-plugin-waterfall",
+  "version": "0.1.0",
+  "main": "index.js",
+  "keywords": [
+    "hexo",
+    "plugin",
+    "waterfall",
+    "gallery",
+    "lightbox"
+  ],
+  "author": "wuhunyu",
+  "license": "MIT",
+  "description": "Hexo waterfall image gallery plugin with lightbox support."
+}
